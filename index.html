@@ -3,67 +3,104 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Victor Salesa Sanz — Music, Code &amp; Books</title>
-<meta name="description" content="Victor Salesa Sanz — Hands-on Architecting, Designing and Developing in Data, AI & Platform. Learning music with code, creating books with AI, and building education apps for my kids.">
+<title>Victor Salesa Sanz — Visual CV (Cyberpunk)</title>
+<meta name="description" content="Victor Salesa Sanz — Hands-on Architecting, Designing and Developing in Data, AI & Platform. Visual CV: experience, skills, projects and education.">
 <style>
   *{box-sizing:border-box}
   html,body{overflow-x:hidden}
-  body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0f2e2e;color:#e8f5f5;line-height:1.6}
+  body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0a0a14;color:#e6f6ff;line-height:1.6}
   img{max-width:100%;height:auto}
-  header img{width:100%;display:block}
-  main{max-width:860px;margin:0 auto;padding:24px 20px 48px;width:100%}
-  .avatar{width:160px;height:160px;border-radius:50%;border:4px solid #2dd4bf;display:block;margin:-90px auto 16px;position:relative;background:#0f2e2e;object-fit:cover}
-  h1{text-align:center;margin:8px 0 4px;font-size:2rem;overflow-wrap:break-word}
-  .tagline{text-align:center;color:#5eead4;margin:0 0 24px}
-  h2{color:#5eead4;border-bottom:1px solid #1f4d4d;padding-bottom:6px}
-  a{color:#5eead4;overflow-wrap:break-word}
-  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
-  .card{background:#134e4e;border-radius:12px;padding:16px;min-width:0}
-  .card h3{margin-top:0}
+  a{color:#00f0ff;overflow-wrap:break-word}
+  .hero{background:linear-gradient(135deg,#0a0a14 0%,#1a0b2e 55%,#0b2e2e 100%);padding:48px 20px 32px;text-align:center}
+  .avatar{width:150px;height:150px;border-radius:50%;border:3px solid #ff2ea6;object-fit:cover;background:#0a0a14;box-shadow:0 0 0 4px #00f0ff33,0 0 32px #ff2ea688,0 0 48px #00f0ff55}
+  h1{font-size:2.6rem;margin:14px 0 4px;line-height:1.1;text-shadow:0 0 24px #ff2ea688}
+  .role{font-size:1.25rem;color:#00f0ff;font-weight:700;margin:0;text-transform:uppercase;letter-spacing:.06em}
+  .sub{color:#b8c6e8;max-width:640px;margin:12px auto 0}
+  .pills{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:18px}
+  .pill{background:#ff2ea622;border:1px solid #ff2ea6;padding:6px 12px;font-size:.9rem;display:inline-flex;align-items:center;gap:6px;clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px)}
+  main{max-width:960px;margin:0 auto;padding:32px 20px 48px;width:100%}
+  h2{color:#00f0ff;font-size:1.4rem;margin:36px 0 16px;text-transform:uppercase;letter-spacing:.08em;text-shadow:0 0 16px #00f0ff66}
+  h2 span{color:#8a7bd8;font-weight:400;font-size:.9rem;text-transform:none;letter-spacing:0}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:12px}
+  .stat{background:#141428;padding:18px;text-align:center;clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px)}
+  .stat b{display:block;font-size:2rem;color:#ff2ea6;line-height:1;text-shadow:0 0 16px #ff2ea688}
+  .stat span{font-size:.85rem;color:#b8c6e8}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
+  .card{background:#141428;padding:18px;min-width:0;clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px)}
+  .card h3{margin:0 0 6px}
+  .card p{margin:0;color:#b8c6e8}
+  .tag{display:inline-block;background:#ff2ea622;color:#ff7ac8;padding:3px 9px;font-size:.8rem;margin:8px 4px 0 0}
+  .timeline{border-left:2px solid #ff2ea6;margin-left:8px;padding-left:22px}
+  .job{position:relative;margin-bottom:22px}
+  .job::before{content:"";position:absolute;left:-29px;top:6px;width:12px;height:12px;background:#00f0ff;box-shadow:0 0 12px #00f0ff}
+  .job h3{margin:0}
+  .when{color:#00f0ff;font-weight:700;font-size:.9rem}
+  .job p{margin:4px 0 0;color:#b8c6e8}
+  .bar{margin:10px 0}
+  .bar label{display:flex;justify-content:space-between;font-size:.95rem}
+  .track{height:10px;background:#141428;margin-top:4px}
+  .fill{height:100%;background:linear-gradient(90deg,#ff2ea6,#00f0ff)}
   .skills{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-  .skills img{width:48px;height:48px;flex:0 0 auto}
-  .links{text-align:center;margin-top:32px}
-  .links a{display:inline-block;margin:6px;padding:10px 18px;background:#2dd4bf;color:#042f2e;border-radius:999px;text-decoration:none;font-weight:600}
-  footer{text-align:center;color:#94a3b8;margin-top:40px;font-size:.9rem}
-  @media (max-width:600px){
-    main{padding:16px 16px 40px}
-    h1{font-size:1.5rem}
-    .avatar{width:120px;height:120px;margin-top:-65px}
-    .skills img{width:40px;height:40px}
-    .links a{display:block;margin:8px auto;max-width:280px}
-  }
+  .skills img{width:48px;height:48px;filter:drop-shadow(0 0 6px #00f0ff44)}
+  .edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
+  .links{text-align:center;margin-top:40px}
+  .links a{display:inline-block;margin:6px;padding:12px 22px;background:#ff2ea6;color:#0a0a14;text-decoration:none;font-weight:700;clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px)}
+  footer{text-align:center;color:#8a7bd8;margin-top:40px;font-size:.9rem}
+  @media (max-width:600px){h1{font-size:1.8rem}.role{font-size:1.05rem}.hero{padding:32px 16px 24px}.avatar{width:120px;height:120px}main{padding:24px 16px 40px}.skills img{width:40px;height:40px}.links a{display:block;margin:8px auto;max-width:280px}}
 </style>
 </head>
 <body>
-<header><img src="https://raw.githubusercontent.com/vsalesa/vsalesa/main/banner.png" alt="Victor Salesa Sanz — Music, Code &amp; Books"></header>
-<main>
+<header class="hero">
   <img class="avatar" src="https://avatars.githubusercontent.com/u/728765?v=4" alt="Victor Salesa Sanz, cyberpunk comic portrait">
   <h1>Victor Salesa Sanz</h1>
-  <p class="tagline">Music, Code &amp; Books</p>
-  <p>I'm a Hands-on Architecting, Designing and Developing professional in Data, AI &amp; Platform. I learn music with code, create books with AI, and build education apps for my kids.</p>
+  <p class="role">Hands-on Architecting, Designing &amp; Developing</p>
+  <p class="sub">Data, AI &amp; Platform · Cloud, Big Data &amp; Integration · Greater Zaragoza Metropolitan Area</p>
+  <div class="pills"><span class="pill"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 19a4.5 4.5 0 0 0 .4-8.98 6 6 0 0 0-11.7 1.4A4 4 0 0 0 7 19h10.5Z"/></svg> Cloud</span><span class="pill"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg> Data</span><span class="pill"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9l-4.7 1.8L12 15.5l-1.8-4.7L5.5 9l4.7-1.3L12 3ZM19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15Z"/></svg> AI</span><span class="pill"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg> Music with code</span><span class="pill"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg> Books with AI</span></div>
+</header>
+<main>
+  <h2>At a glance <span>— the numbers</span></h2>
+  <div class="stats">
+    <div class="stat"><b>15+</b><span>years in tech</span></div>
+    <div class="stat"><b>892</b><span>GitHub commits</span></div>
+    <div class="stat"><b>176</b><span>pull requests</span></div>
+    <div class="stat"><b>12</b><span>repos contributed to</span></div>
+    <div class="stat"><b>500+</b><span>LinkedIn connections</span></div>
+  </div>
 
-  <h2>Featured</h2>
-  <div class="cards">
-    <div class="card">
-      <h3><a href="https://github.com/vsalesa/tidal-studio">tidal-studio</a></h3>
-      <p>Learn music and TidalCycles live with AI teacher “Maestro”.</p>
+  <h2>Experience <span>— timeline</span></h2>
+  <div class="timeline">
+    <div class="job">
+      <h3>ServiZurich — Technology Delivery Center Barcelona</h3>
+      <div class="when">2021 — 2026 · 5 yrs 4 mos · Remote</div>
+      <p><b>Hands-on Architecting, Designing and Developing, Data, AI &amp; Platform — Retail &amp; Life Tech</b> · Jan 2026 — Nov 2026<br>
+      <b>Life Squad Lead, Data, AI &amp; Platform — DBI</b> · Jul 2024 — Jan 2026<br>
+      <b>Cloud &amp; Data Platform Engineer — DBI</b> · Aug 2021 — Jul 2024</p>
     </div>
-    <div class="card">
-      <h3><a href="https://github.com/vsalesa/books">books</a></h3>
-      <p>Create books in various genres with AI, including a skill for AI-assisted book creation inside the repo.</p>
+    <div class="job">
+      <h3>Devoteam</h3>
+      <div class="when">May 2015 — Aug 2021 · 6 yrs 4 mos</div>
+      <p><b>Int. Cloud Platform Engineer for Walgreens Boots Alliance</b> · Sep 2019 — Aug 2021<br>
+      <b>International Cloud Platform Big Data Engineer for Walgreens Boots Alliance</b> · Sep 2018 — Aug 2019<br>
+      <b>International Business Intelligence &amp; Data Analytics Engineer for Walgreens Boots Alliance</b> · May 2015 — Sep 2018</p>
+    </div>
+    <div class="job">
+      <h3>GFT Group</h3>
+      <div class="when">Aug 2013 — May 2015</div>
+      <p><b>BI Business Analyst, Technical Lead &amp; Engineer for Deutsche Bank</b></p>
+    </div>
+    <div class="job">
+      <h3>Earlier</h3>
+      <div class="when">2006 — 2013</div>
+      <p>Comextic Soluciones de Negocio, Gas Aragón, VIA AUGUSTA, GTD, Universidad de Zaragoza and Teltronic — BI, data integration, R&amp;D and embedded software.</p>
     </div>
   </div>
 
-  <h2>Education apps for my kids</h2>
-  <ul>
-    <li><a href="https://github.com/vsalesa/sociales4primaria">sociales4primaria</a></li>
-    <li><a href="https://github.com/vsalesa/sociales6primaria">sociales6primaria</a></li>
-    <li><a href="https://github.com/vsalesa/atlas-del-cuerpo-6-primaria">atlas-del-cuerpo-6-primaria</a></li>
-    <li><a href="https://github.com/vsalesa/mcm_and_mcd_exercises">mcm_and_mcd_exercises</a></li>
-  </ul>
-
-  <h2>Languages and Tools</h2>
-  <div class="skills">
+  <h2>What I do <span>— skills in focus</span></h2>
+  <div class="bar"><label><span>Cloud &amp; Data Platforms</span><span>Azure · AWS</span></label><div class="track"><div class="fill" style="width:92%"></div></div></div>
+  <div class="bar"><label><span>Data Engineering &amp; Big Data</span><span>APIs · Integration</span></label><div class="track"><div class="fill" style="width:88%"></div></div></div>
+  <div class="bar"><label><span>Backend &amp; Distributed Systems</span><span>Python</span></label><div class="track"><div class="fill" style="width:90%"></div></div></div>
+  <div class="bar"><label><span>AI &amp; Applied Learning</span><span>Books · Music</span></label><div class="track"><div class="fill" style="width:80%"></div></div></div>
+  <div class="skills" style="margin-top:18px">
     <img src="https://skillicons.dev/icons?i=python" alt="Python">
     <img src="https://skillicons.dev/icons?i=html" alt="HTML">
     <img src="https://skillicons.dev/icons?i=kotlin" alt="Kotlin">
@@ -76,19 +113,45 @@
     <img src="https://skillicons.dev/icons?i=vscode" alt="VS Code">
   </div>
 
-  <h2>Fun Facts</h2>
-  <ul>
-    <li>I'm learning music with code — TidalCycles and SuperCollider.</li>
-    <li>I create books in various genres with AI.</li>
-    <li>I build education apps for my kids — Maths, Social Sciences, and the Human Body.</li>
-    <li>Code. Learn. Repeat.</li>
-  </ul>
+  <h2>Featured projects <span>— what I'm building now</span></h2>
+  <div class="cards">
+    <div class="card">
+      <h3><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg> <a href="https://github.com/vsalesa/tidal-studio">tidal-studio</a></h3>
+      <p>Learn music and TidalCycles live with AI teacher “Maestro”.</p>
+      <span class="tag">Python</span><span class="tag">Music</span><span class="tag">AI teacher</span>
+    </div>
+    <div class="card">
+      <img src="https://raw.githubusercontent.com/vsalesa/books/main/cuanto-mejor-peor/materiales/miniaturas_canva_REV02/pagina_001.png" alt="Cuanto mejor, peor — book cover" style="width:120px;border-radius:8px;float:right;margin:0 0 8px 12px">
+      <h3><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg> <a href="https://github.com/vsalesa/books">books</a></h3>
+      <p>Create books in various genres with AI, with a skill for AI-assisted book creation inside the repo.</p>
+      <span class="tag">AI</span><span class="tag">Writing</span><span class="tag">Skills</span>
+    </div>
+    <div class="card">
+      <h3><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg> <a href="https://github.com/vsalesa/sociales6primaria">Education apps</a></h3>
+      <p>Apps for my kids: Social Sciences, Human Body and Maths.</p>
+      <span class="tag">sociales6primaria</span><span class="tag">atlas-del-cuerpo</span><span class="tag">mcm_and_mcd</span>
+    </div>
+  </div>
+
+  <h2>Education <span>— where I learned</span></h2>
+  <div class="edu">
+    <div class="card"><h3><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg> Universidad de Zaragoza</h3><p>Technical Engineer, Computer Science · 1999–2003</p></div>
+    <div class="card"><h3><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1" fill="currentColor"/></svg> Universidad de Zaragoza</h3><p>Technical Engineer, Telecommunications — Electronic Systems · 2003–2006</p></div>
+    <div class="card"><h3><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.4 1 2.3h6c0-.9.4-1.8 1-2.3A7 7 0 0 0 12 2Z"/></svg> CREA</h3><p>Master in Business Innovation · 2011</p></div>
+  </div>
+
+  <h2>Fun facts</h2>
+  <div class="cards">
+    <div class="card"><p>Learning music with code — TidalCycles and SuperCollider.</p></div>
+    <div class="card"><p>Creating books in various genres with AI.</p></div>
+    <div class="card"><p>Building education apps for my kids.</p></div>
+  </div>
 
   <div class="links">
     <a href="https://github.com/vsalesa">GitHub</a>
     <a href="https://www.linkedin.com/in/victor-salesa-sanz/">LinkedIn</a>
   </div>
-  <footer>Victor Salesa Sanz · Greater Zaragoza Metropolitan Area</footer>
+  <footer>Victor Salesa Sanz · Greater Zaragoza Metropolitan Area · Code. Learn. Repeat.</footer>
 </main>
 </body>
 </html>
