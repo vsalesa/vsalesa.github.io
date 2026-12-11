@@ -12,7 +12,7 @@
   img{max-width:100%;height:auto}
   a{color:#00f0ff;overflow-wrap:break-word}
   .hero{background:#0a0a14;padding:0;text-align:left;display:grid;grid-template-columns:1.05fr 1fr;align-items:stretch}
-  .hero-text{padding:48px 24px 40px 32px}
+  .hero-text{padding:48px 24px 40px max(32px,calc((100vw - 960px)/2 + 20px))}
   .hero-img{background:url("hero-hacker.jpg") center 20%/cover no-repeat;min-height:440px;-webkit-mask-image:linear-gradient(to right,transparent,#000 28%);mask-image:linear-gradient(to right,transparent,#000 28%)}
   .avatar{width:110px;height:110px;border-radius:50%;border:3px solid #ff2ea6;object-fit:cover;background:#0a0a14;box-shadow:0 0 0 4px #00f0ff33,0 0 32px #ff2ea688,0 0 48px #00f0ff55}
   h1{font-size:2.6rem;margin:14px 0 4px;line-height:1.1;text-shadow:0 0 24px #ff2ea688}
